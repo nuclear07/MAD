@@ -1,3 +1,20 @@
+# Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Android
+android/.gradle/
+android/app/build/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+
+# VS Code
+.vscode/
+
 # Miscellaneous
 *.class
 *.log
@@ -44,3 +61,4 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
